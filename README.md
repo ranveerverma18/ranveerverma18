@@ -2,23 +2,21 @@
 <h3 align="center">🚀 Aspiring Data Engineer | DSA • System Design • ML Systems</h3>
 <br/>
 
-<img align="right" alt="Coding" width="350" src="https://media.tenor.com/y2JXkY1pXkwAAAAM/cat-computer.gif" />
-
+<img align="right" alt="Coding" width="350"
+src="https://media.tenor.com/y2JXkY1pXkwAAAAC/cat-computer.gif" />
 🌱 Currently diving deeper into **Data Engineering, ML Systems & System Design**
 
 - 📫 How to reach me: **ranveerverma2003@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/ranveer-verma-993404230/" target="blank">
-<img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="30" width="40" />
-</a>
-<a href="https://x.com/Ranveer181203" target="blank">
-<img align="center" src="https://cdn.simpleicons.org/x/white" height="30" width="40" />
-</a>
-</p>
 
-<br clear="both"/>
+<p align="left">
+  <a href="https://www.linkedin.com/in/ranveer-verma-993404230/" target="_blank">
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="35"/>
+  </a><a href="https://x.com/Ranveer181203" target="_blank">
+    <img src="https://cdn.simpleicons.org/x/white" height="35"/>
+  </a>
+</p>
 
 # 💻 Tech Stack:
 
